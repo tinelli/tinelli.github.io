@@ -56,7 +56,7 @@ params:
      "I am an Erich Funke Professor of [Computer Science](https://www.cs.uiowa.edu/)
       at the [University of Iowa](https://www.uiowa.edu/). 
       I have a PhD from the University of Illinois at Urbana-Champaign.
-      My geneal research interests include automated reasoning, formaL methods,
+      My general research interests include automated reasoning, formaL methods,
       and software verification.
       I have done foundational work in 
       [Satisfiability Modulo Theories](http://en.wikipedia.org/wiki/Satisfiability_Modulo_Theories)
@@ -66,7 +66,7 @@ params:
       proof-certificate generation in automated reasoning and model checking,
       logical frameworks for proof systems, 
       integration of automated theorem provers into proof assistants,
-      intermediate languages design for model checking, and 
+      intermediate language design for model checking, and 
       model-checking-based security analysis.
       I am one of the founding faculty members of the 
       [Computational Logic Center](https://clc.cs.uiowa.edu) at Iowa.
