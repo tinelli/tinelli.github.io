@@ -27,7 +27,7 @@ description: "Recent courses taught by Prof. Cesare Tinelli."
 [Spring 2024](https://homepage.cs.uiowa.edu/~tinelli/classes/4980/Spring24/)
 
 **CS:4980** Foundations of Embedded Systems
-[Spring 2026](https://tinelli.github.io/CS5980/),
+[Fall 2026](https://tinelli.github.io/CS5980/),
 [Spring 2020](https://homepage.cs.uiowa.edu/~tinelli/classes/4980/Spring20/)
 
 **CS:5810** Formal Methods in Software Engineering 
