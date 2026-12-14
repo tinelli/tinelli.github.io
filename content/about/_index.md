@@ -34,4 +34,4 @@ He received an NSF CAREER award in 2003 for a project on improving extended stat
 {{< /collapse >}}
 
 
-[Full CV](../docs/cv.pdf)
+[Full CV](../docs/tinelli-cv.pdf)
