@@ -17,7 +17,7 @@ description: "Projects and grants by Prof. Cesare Tinelli."
 
 * [cvc5](https://cvc5.github.io), an industrial strengh SMT solver
 
-* [Kind 2](http://kind2-mc.github.io/kind2/), a multi-engine model checker for infinite-state systems
+* [Kind 2](http://kind2-mc.github.io/), a multi-engine model checker for infinite-state systems
 
 * [SMT-LIB](http://www.SMT-LIB.org/), a standard I/O language for SMT solvers
 
